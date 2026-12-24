@@ -6,6 +6,8 @@ Controle de estoque externo para promotores de loja: visitas, fotos, contagem e 
 
 ![Tela Início da demonstração, com lojas em dia, ações do dia e validade do estoque](img/inicio.png)
 
+**[Abrir a demonstração](https://heb-ert.github.io/estokng-vitrine/)**
+
 ## O que o sistema resolve
 
 - **Validade:** mostra o que venceu e o que vence nos próximos dias, por produto e por loja.
@@ -15,7 +17,7 @@ Controle de estoque externo para promotores de loja: visitas, fotos, contagem e 
 
 ## Demonstração navegável
 
-O arquivo [`index.html`](index.html) traz o painel e uma visita simulada no app do promotor. Baixe e abra no navegador: não precisa de servidor nem de internet.
+O arquivo [`index.html`](index.html) traz o painel e uma visita simulada no app do promotor. Abra em [heb-ert.github.io/estokng-vitrine](https://heb-ert.github.io/estokng-vitrine/) ou baixe o arquivo: ele também funciona sem internet.
 
 As telas foram **redesenhadas para esta vitrine**, com o visual do [Lumo](https://github.com/Heb-ert/lumo-vitrine). A interface do sistema real é diferente.
 
