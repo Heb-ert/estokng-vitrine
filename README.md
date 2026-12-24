@@ -4,9 +4,9 @@ Controle de estoque externo para promotores de loja: visitas, fotos, contagem e 
 
 > **Todos os dados são fictícios.** Pessoas, redes, lojas, produtos e quantidades foram criados para a demonstração.
 
-![Tela Início da demonstração, com lojas em dia, ações do dia e validade do estoque](img/inicio.png)
+[![Abrir demonstração](img/abrir.svg)](https://heb-ert.github.io/estokng-vitrine/)
 
-**[Abrir a demonstração](https://heb-ert.github.io/estokng-vitrine/)**
+[![Tela Início da demonstração, com lojas em dia, ações do dia e validade do estoque](img/inicio.png)](https://heb-ert.github.io/estokng-vitrine/)
 
 ## O que o sistema resolve
 
