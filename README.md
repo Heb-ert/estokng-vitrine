@@ -19,7 +19,7 @@ Controle de estoque externo para promotores de loja: visitas, fotos, contagem e 
 
 O arquivo [`index.html`](index.html) traz o painel e uma visita simulada no app do promotor. Abra em [heb-ert.github.io/estokng-vitrine](https://heb-ert.github.io/estokng-vitrine/) ou baixe o arquivo: ele também funciona sem internet.
 
-As telas foram **redesenhadas para esta vitrine**, com o visual do [Lumo](https://github.com/Heb-ert/lumo-vitrine). A interface do sistema real é diferente.
+As telas foram **redesenhadas para esta vitrine**. A interface do sistema real é diferente.
 
 | Estoque e validade | App do promotor |
 | :-: | :-: |
