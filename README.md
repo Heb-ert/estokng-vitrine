@@ -1,1 +1,38 @@
-# estokng-vitrine
+# EstokNG
+
+Controle de estoque externo para promotores de loja: visitas, fotos, contagem e validade dos produtos nas redes. Participei com **consultoria** e com o **deploy em servidor VPS**. O código do sistema é privado e o desenvolvimento não é de minha autoria.
+
+> **Todos os dados são fictícios.** Pessoas, redes, lojas, produtos e quantidades foram criados para a demonstração.
+
+![Tela Início da demonstração, com lojas em dia, ações do dia e validade do estoque](img/inicio.png)
+
+## O que o sistema resolve
+
+- **Validade:** mostra o que venceu e o que vence nos próximos dias, por produto e por loja.
+- **Visitas:** registra fotos, tempo em loja e distância do check-in.
+- **Contagem:** o promotor lança caixas e validade pelo celular, mesmo sem internet.
+- **Avarias:** documentos escaneados e quantidades por produto e loja.
+
+## Demonstração navegável
+
+O arquivo [`index.html`](index.html) traz o painel e uma visita simulada no app do promotor. Baixe e abra no navegador: não precisa de servidor nem de internet.
+
+As telas foram **redesenhadas para esta vitrine**, com o visual do Lumo. A interface do sistema real é diferente.
+
+| Estoque e validade | App do promotor |
+| :-: | :-: |
+| ![Tela Estoque e validade](img/estoque.png) | ![Simulação do app do promotor](img/app.png) |
+
+## Minha participação
+
+- Consultoria no projeto.
+- Publicação do sistema em servidor VPS.
+
+## Tecnologias
+
+- **Sistema:** Python, Django e PostgreSQL, com app instalável no celular.
+- **Demonstração:** um único arquivo HTML, sem bibliotecas.
+
+## Contato
+
+[Hebert Souza Santos no LinkedIn](https://www.linkedin.com/in/hebertsouzasantos). Fonte Plus Jakarta Sans, sob a [SIL Open Font License](LICENCA-FONTE.txt).
